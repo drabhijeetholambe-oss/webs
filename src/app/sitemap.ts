@@ -5,7 +5,7 @@ import { articles } from "./config/articles";
 const siteUrl = "https://www.drabhijeetholambe.com";
 
 // Date the page content last changed. Update it when a page's text changes, so search engines can trust lastModified.
-const CONTENT_UPDATED = "2026-10-05";
+const CONTENT_UPDATED = "2026-12-12";
 
 const translated: Record<string, { hi: string; mr: string }> = {
   "/": { hi: "/hi", mr: "/mr" },
