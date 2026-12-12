@@ -20,7 +20,7 @@ export const articles: Article[] = [
   {
     slug: "psychiatrist-fees-in-mumbai",
     title: "How much does a psychiatrist cost in Mumbai?",
-    description: "What decides psychiatrist fees in Mumbai, what a first visit and follow ups cost at Dr. Abhijeet Holambe's Malad West practice, and other costs to plan for.",
+    description: "What decides psychiatrist fees in Mumbai, what a first visit and follow ups cost at Dr. Abhijeet Holambe's Malad East practice, and other costs to plan for.",
     published: DATE,
     updated: DATE,
     intro: "Cost is one of the first questions people ask before booking. Fees in Mumbai vary from one psychiatrist to another, so it helps to know what affects the price and what you are paying for.",
@@ -38,7 +38,7 @@ export const articles: Article[] = [
       {
         heading: "Fees at Dr. Holambe's practice",
         paragraphs: [
-          "At Sun Multispeciality Hospital in Malad West, the first consultation with Dr. Abhijeet Holambe is ₹1,800 and each follow up is ₹1,500. Online consultations are available by appointment.",
+          "At Madhav Multispeciality Hospital in Malad East, the first consultation with Dr. Abhijeet Holambe is ₹1,800 and each follow up is ₹1,500. Online consultations are available by appointment.",
           "The first consultation is a detailed conversation about your concerns, health history, sleep, daily life and any medicines you take. Follow ups are used to review progress and adjust the plan.",
         ],
       },
