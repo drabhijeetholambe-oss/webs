@@ -1,9 +1,9 @@
 export const services = {
   "anxiety-panic-disorder": {
     "title": "Anxiety and Panic Disorder",
-    "heading": "Anxiety and Panic Disorder Treatment in Malad West, Mumbai",
-    "seoTitle": "Anxiety and Panic Disorder Psychiatrist in Malad West, Mumbai",
-    "description": "Consult a psychiatrist in Malad West, Mumbai about ongoing worry, panic episodes, physical anxiety symptoms, and how these concerns are affecting daily life.",
+    "heading": "Anxiety and Panic Disorder Treatment in Malad East, Mumbai",
+    "seoTitle": "Anxiety and Panic Disorder Psychiatrist in Malad East, Mumbai",
+    "description": "Consult a psychiatrist in Malad East, Mumbai about ongoing worry, panic episodes, physical anxiety symptoms, and how these concerns are affecting daily life.",
     "summary": [
       "Anxiety is a common response to stress, but it can become difficult to manage when worry feels constant or fear keeps interrupting everyday activities. Panic episodes may bring a sudden rush of fear along with a pounding heart, breathlessness, shaking, dizziness, or a sense that something terrible is happening. These experiences are real and can feel frightening.",
       "An assessment looks at what you are experiencing, when it began, and how it affects sleep, work, studies, relationships, and health. Anxiety can have several causes, and a careful conversation helps decide whether the symptoms fit an anxiety condition or need another kind of assessment."
@@ -42,9 +42,9 @@ export const services = {
   },
   "depression": {
     "title": "Depression",
-    "heading": "Depression Treatment in Malad West, Mumbai",
-    "seoTitle": "Depression Psychiatrist in Malad West, Mumbai",
-    "description": "A psychiatric consultation in Malad West, Mumbai can help assess low mood, loss of interest, changes in sleep or appetite, and their effect on daily life.",
+    "heading": "Depression Treatment in Malad East, Mumbai",
+    "seoTitle": "Depression Psychiatrist in Malad East, Mumbai",
+    "description": "A psychiatric consultation in Malad East, Mumbai can help assess low mood, loss of interest, changes in sleep or appetite, and their effect on daily life.",
     "summary": [
       "Depression can change how a person feels, thinks, sleeps, eats, and manages everyday tasks. It is more than a passing low mood. Some people feel sad or empty; others notice irritability, numbness, exhaustion, or difficulty enjoying things they used to value. It can affect anyone, and it is not a personal failure.",
       "A psychiatrist can listen to what has changed, how long it has been happening, and what else may be contributing. Stress, physical health, medicines, grief, sleep, and life circumstances may all be relevant. The assessment helps identify useful next steps without assuming that one plan fits everyone."
@@ -83,9 +83,9 @@ export const services = {
   },
   "sleep-disorders": {
     "title": "Sleep Disorders",
-    "heading": "Sleep Disorder Treatment in Malad West, Mumbai",
-    "seoTitle": "Sleep Disorder Psychiatrist in Malad West, Mumbai",
-    "description": "Consult a psychiatrist in Malad West, Mumbai about insomnia, repeated waking, irregular sleep, and sleep concerns linked with mood or anxiety.",
+    "heading": "Sleep Disorder Treatment in Malad East, Mumbai",
+    "seoTitle": "Sleep Disorder Psychiatrist in Malad East, Mumbai",
+    "description": "Consult a psychiatrist in Malad East, Mumbai about insomnia, repeated waking, irregular sleep, and sleep concerns linked with mood or anxiety.",
     "summary": [
       "Sleep difficulties include trouble falling asleep, waking often, waking too early, sleeping at unusual times, or not feeling rested after sleep. Ongoing sleep problems can affect memory, mood, energy, concentration, and physical health. They can also be connected with stress, anxiety, depression, medicines, pain, shift work, or other health conditions.",
       "A consultation reviews your usual sleep schedule, how long the concern has been present, and what you have already tried. Your daytime functioning and general health matter too. Sometimes a primary-care assessment or a sleep specialist is useful alongside psychiatric care."
@@ -124,9 +124,9 @@ export const services = {
   },
   "sexual-health": {
     "title": "Sexual Health",
-    "heading": "Sexual Health Psychiatrist and Sexologist in Malad West, Mumbai",
-    "seoTitle": "Sexual Health Psychiatrist and Sexologist in Malad West, Mumbai",
-    "description": "Confidential consultation in Malad West, Mumbai for erectile difficulties, premature ejaculation, low desire and performance anxiety with Dr. Abhijeet Holambe.",
+    "heading": "Sexual Health Psychiatrist and Sexologist in Malad East, Mumbai",
+    "seoTitle": "Sexual Health Psychiatrist and Sexologist in Malad East, Mumbai",
+    "description": "Confidential consultation in Malad East, Mumbai for erectile difficulties, premature ejaculation, low desire and performance anxiety with Dr. Abhijeet Holambe.",
     "summary": [
       "Sexual concerns are common and can be influenced by physical health, stress, mood, relationship experiences, medicines, sleep, and other factors. Difficulties with erections, ejaculation, desire, or performance can feel private and hard to bring up. A consultation offers a respectful setting to discuss what is happening without blame or judgement.",
       "A psychiatrist can review the concern, its timing, relevant health history, and its effect on wellbeing or relationships. Some symptoms need assessment by a physician, urologist, or another specialist as well. The purpose of the first conversation is to understand the situation and decide on appropriate next steps, not to assume a cause."
@@ -165,9 +165,9 @@ export const services = {
   },
   "de-addiction": {
     "title": "Substance Use and De-addiction",
-    "heading": "Substance Use Treatment in Malad West, Mumbai",
-    "seoTitle": "Substance Use Psychiatrist in Malad West, Mumbai",
-    "description": "Psychiatric consultation in Malad West, Mumbai for alcohol or drug use, cravings, difficulty cutting down, and related mental health concerns.",
+    "heading": "Substance Use Treatment in Malad East, Mumbai",
+    "seoTitle": "Substance Use Psychiatrist in Malad East, Mumbai",
+    "description": "Psychiatric consultation in Malad East, Mumbai for alcohol or drug use, cravings, difficulty cutting down, and related mental health concerns.",
     "summary": [
       "Substance use can affect health, sleep, mood, money, work, studies, and relationships. A person may notice they are using more than intended, finding it hard to cut down, or continuing despite problems. Alcohol, prescription medicines, nicotine, and other drugs can each have different risks and withdrawal effects.",
       "A psychiatrist can discuss what is being used, how often, and what happens when you reduce or stop. This conversation helps identify immediate safety concerns, other health needs, and possible support. You can speak honestly without needing to have a complete plan before your first appointment."
@@ -206,9 +206,9 @@ export const services = {
   },
   "bipolar-disorder": {
     "title": "Bipolar Disorder",
-    "heading": "Bipolar Disorder Treatment in Malad West, Mumbai",
-    "seoTitle": "Bipolar Disorder Psychiatrist in Malad West, Mumbai",
-    "description": "Psychiatric assessment in Malad West, Mumbai for significant changes in mood, energy, sleep, and activity that may suggest bipolar disorder.",
+    "heading": "Bipolar Disorder Treatment in Malad East, Mumbai",
+    "seoTitle": "Bipolar Disorder Psychiatrist in Malad East, Mumbai",
+    "description": "Psychiatric assessment in Malad East, Mumbai for significant changes in mood, energy, sleep, and activity that may suggest bipolar disorder.",
     "summary": [
       "Bipolar disorder involves episodes of depression and episodes of elevated or unusually irritable mood. During an elevated period, a person may sleep much less, speak quickly, feel unusually energetic, take on many activities, or make decisions they would not usually make. These periods can vary in length and intensity.",
       "Mood changes can have several explanations, so diagnosis needs a careful history rather than a single symptom checklist. A psychiatrist may ask about the timing of mood episodes, sleep, medicines, substance use, family history, and how others have noticed changes. With your permission, input from someone who knows you can sometimes make the history clearer."
@@ -247,9 +247,9 @@ export const services = {
   },
   "schizophrenia-psychosis": {
     "title": "Schizophrenia and Psychosis",
-    "heading": "Schizophrenia and Psychosis Treatment in Malad West, Mumbai",
-    "seoTitle": "Schizophrenia and Psychosis Psychiatrist in Malad West, Mumbai",
-    "description": "Psychiatric consultation in Malad West, Mumbai for experiences such as hearing or seeing things others do not, strong unusual beliefs, or changes in thinking.",
+    "heading": "Schizophrenia and Psychosis Treatment in Malad East, Mumbai",
+    "seoTitle": "Schizophrenia and Psychosis Psychiatrist in Malad East, Mumbai",
+    "description": "Psychiatric consultation in Malad East, Mumbai for experiences such as hearing or seeing things others do not, strong unusual beliefs, or changes in thinking.",
     "summary": [
       "Psychosis describes experiences such as hearing voices, seeing things others do not, holding beliefs that others do not share, or finding it difficult to organise thoughts. These experiences can occur for different reasons, including mental health conditions, substance use, medicines, sleep loss, or physical illness. Schizophrenia is one possible diagnosis and requires a thorough assessment.",
       "These experiences can be confusing or frightening for the person and those around them. A respectful assessment focuses on what the person is noticing, when it began, daily functioning, sleep, substance use, and physical health. Information from a trusted person can help when the patient agrees, but the consultation should make room for the individual’s own account."
@@ -288,9 +288,9 @@ export const services = {
   },
   "ocd": {
     "title": "Obsessive-Compulsive Disorder (OCD)",
-    "heading": "OCD Treatment in Malad West, Mumbai",
-    "seoTitle": "OCD Psychiatrist in Malad West, Mumbai",
-    "description": "Consult a psychiatrist in Malad West, Mumbai about intrusive thoughts, repeated checking or rituals, and the distress or time these symptoms create.",
+    "heading": "OCD Treatment in Malad East, Mumbai",
+    "seoTitle": "OCD Psychiatrist in Malad East, Mumbai",
+    "description": "Consult a psychiatrist in Malad East, Mumbai about intrusive thoughts, repeated checking or rituals, and the distress or time these symptoms create.",
     "summary": [
       "Obsessive-compulsive disorder can involve unwanted, recurring thoughts, images, or urges and repeated actions or mental rituals used to reduce distress. Examples include checking, washing, arranging, repeating, or seeking reassurance. Many people recognise that the cycle feels excessive but still find it difficult to stop.",
       "OCD is not simply being tidy or particular. Symptoms can take a lot of time, cause shame, and interfere with work, study, sleep, or relationships. An assessment explores the content and pattern of obsessions and compulsions, how much time they take, and whether another concern may better explain the experience."
@@ -329,9 +329,9 @@ export const services = {
   },
   "adhd-autism": {
     "title": "ADHD and Autism",
-    "heading": "ADHD and Autism Assessment in Malad West, Mumbai",
-    "seoTitle": "ADHD and Autism Psychiatrist in Malad West, Mumbai",
-    "description": "Psychiatric consultation in Malad West, Mumbai for attention, organisation, social communication, sensory, or developmental concerns in adults and young people.",
+    "heading": "ADHD and Autism Assessment in Malad East, Mumbai",
+    "seoTitle": "ADHD and Autism Psychiatrist in Malad East, Mumbai",
+    "description": "Psychiatric consultation in Malad East, Mumbai for attention, organisation, social communication, sensory, or developmental concerns in adults and young people.",
     "summary": [
       "ADHD and autism are neurodevelopmental conditions. ADHD may involve differences in attention, impulsivity, activity, organisation, or time management. Autism may involve differences in social communication, sensory processing, routines, and focused interests. People experience these traits in varied ways, and many have strengths alongside areas where support helps.",
       "Assessment looks at whether patterns began during development, how they appear in different settings, and whether sleep, anxiety, mood, learning, physical health, or other factors could explain the difficulties. A diagnosis should not be made from one online quiz. For a child or teenager, family observations and developmental history can be helpful."
@@ -370,9 +370,9 @@ export const services = {
   },
   "dementia-memory": {
     "title": "Dementia and Memory Problems",
-    "heading": "Memory Problems and Dementia Assessment in Malad West, Mumbai",
-    "seoTitle": "Dementia and Memory Psychiatrist in Malad West, Mumbai",
-    "description": "Assessment in Malad West, Mumbai for memory changes, confusion, thinking difficulties, and support needs for older adults and caregivers.",
+    "heading": "Memory Problems and Dementia Assessment in Malad East, Mumbai",
+    "seoTitle": "Dementia and Memory Psychiatrist in Malad East, Mumbai",
+    "description": "Assessment in Malad East, Mumbai for memory changes, confusion, thinking difficulties, and support needs for older adults and caregivers.",
     "summary": [
       "Memory lapses can have many causes. Ageing, poor sleep, stress, depression, medication effects, vitamin or thyroid problems, and neurological conditions may all affect memory or thinking. Dementia describes a progressive decline that interferes with everyday independence; it is not the only explanation for forgetfulness.",
       "A careful assessment asks when changes began, whether they are getting worse, and which everyday activities have become harder. A family member or caregiver can help describe changes with the person's agreement. Depending on the symptoms, medical tests or referral to a neurologist or other specialist may be recommended."
@@ -411,9 +411,9 @@ export const services = {
   },
   "gender-identity-support": {
     "title": "Gender Identity Support",
-    "heading": "Gender Identity Support in Malad West, Mumbai",
-    "seoTitle": "Gender Identity Support Psychiatrist in Malad West, Mumbai",
-    "description": "Respectful, confidential mental health consultation in Malad West, Mumbai for wellbeing and concerns connected with gender identity or transition.",
+    "heading": "Gender Identity Support in Malad East, Mumbai",
+    "seoTitle": "Gender Identity Support Psychiatrist in Malad East, Mumbai",
+    "description": "Respectful, confidential mental health consultation in Malad East, Mumbai for wellbeing and concerns connected with gender identity or transition.",
     "summary": [
       "Gender identity is a personal part of who someone is; it is not, by itself, a mental illness. People may seek mental health support for stress, anxiety, low mood, relationships, family conversations, discrimination, or questions about social or medical transition. A respectful consultation listens to the person’s goals and uses their name and pronouns where shared.",
       "The appointment can focus on wellbeing and the concerns the person chooses to discuss. It does not require someone to adopt a particular identity or make a decision about transition. If a person is exploring medical care, a psychiatrist can discuss mental health needs and coordinate with relevant medical professionals when appropriate."
@@ -452,9 +452,9 @@ export const services = {
   },
   "personality-disorders": {
     "title": "Personality Disorders",
-    "heading": "Personality Disorder Assessment in Malad West, Mumbai",
-    "seoTitle": "Personality Disorder Psychiatrist in Malad West, Mumbai",
-    "description": "Psychiatric consultation in Malad West, Mumbai for long-standing emotional, relationship, self-image, or behaviour patterns causing distress.",
+    "heading": "Personality Disorder Assessment in Malad East, Mumbai",
+    "seoTitle": "Personality Disorder Psychiatrist in Malad East, Mumbai",
+    "description": "Psychiatric consultation in Malad East, Mumbai for long-standing emotional, relationship, self-image, or behaviour patterns causing distress.",
     "summary": [
       "Personality describes familiar ways of thinking, feeling, relating, and responding to situations. A personality disorder may be considered when these patterns are long-standing, inflexible, and repeatedly cause distress or difficulty across areas of life. A label should not be used casually or as a judgement about someone's character.",
       "People may seek help for intense emotions, fear of rejection, unstable relationships, impulsive actions, an uncertain sense of self, or difficulty trusting others. These experiences can have different explanations. Assessment looks at the full history, current stress, mood and anxiety symptoms, safety, and what the person hopes to change."
@@ -493,9 +493,9 @@ export const services = {
   },
   "stress-burnout": {
     "title": "Stress and Workplace Burnout",
-    "heading": "Stress and Workplace Burnout Consultation in Malad West, Mumbai",
-    "seoTitle": "Stress and Burnout Psychiatrist in Malad West, Mumbai",
-    "description": "Psychiatric consultation in Malad West, Mumbai for prolonged stress, exhaustion, work-related strain, and changes in sleep or mood.",
+    "heading": "Stress and Workplace Burnout Consultation in Malad East, Mumbai",
+    "seoTitle": "Stress and Burnout Psychiatrist in Malad East, Mumbai",
+    "description": "Psychiatric consultation in Malad East, Mumbai for prolonged stress, exhaustion, work-related strain, and changes in sleep or mood.",
     "summary": [
       "Stress is a response to demands or uncertainty. When pressure continues without enough recovery, a person may feel exhausted, detached, irritable, less effective, or unable to switch off. Work can be a major source, but caregiving, study, health, relationships, and financial strain can also contribute. Burnout is a description of a pattern of exhaustion and reduced capacity, not a personal weakness.",
       "A consultation can look at what is happening in your life and whether anxiety, depression, sleep problems, or another health concern is also present. It can help separate what might improve with practical changes from symptoms that deserve psychiatric care."
@@ -534,9 +534,9 @@ export const services = {
   },
   "productivity-focus": {
     "title": "Productivity and Focus",
-    "heading": "Productivity and Focus Consultation in Malad West, Mumbai",
-    "seoTitle": "Productivity and Focus Psychiatrist in Malad West, Mumbai",
-    "description": "Consult a psychiatrist in Malad West, Mumbai about persistent concentration, task completion, motivation, and focus difficulties.",
+    "heading": "Productivity and Focus Consultation in Malad East, Mumbai",
+    "seoTitle": "Productivity and Focus Psychiatrist in Malad East, Mumbai",
+    "description": "Consult a psychiatrist in Malad East, Mumbai about persistent concentration, task completion, motivation, and focus difficulties.",
     "summary": [
       "Difficulty focusing or finishing tasks can arise for many reasons. Sleep loss, stress, anxiety, depression, ADHD, physical health, medicines, and an overloaded schedule can all play a part. A productivity concern does not automatically mean that a person has a disorder, and self-criticism often makes it harder to see what is actually getting in the way.",
       "A consultation reviews when the difficulty began, whether it appears at work and at home, and what effect it has on everyday life. Looking at sleep, mood, attention, routines, and developmental history can help identify whether psychiatric care, practical support, or a different evaluation is appropriate."
@@ -575,9 +575,9 @@ export const services = {
   },
   "relationship-couples-counselling": {
     "title": "Relationship and Couples Counselling",
-    "heading": "Relationship and Couples Counselling in Malad West, Mumbai",
-    "seoTitle": "Relationship and Couples Counselling in Malad West, Mumbai",
-    "description": "Consultation in Malad West, Mumbai for relationship distress, communication difficulties, and mental health concerns affecting a partnership.",
+    "heading": "Relationship and Couples Counselling in Malad East, Mumbai",
+    "seoTitle": "Relationship and Couples Counselling in Malad East, Mumbai",
+    "description": "Consultation in Malad East, Mumbai for relationship distress, communication difficulties, and mental health concerns affecting a partnership.",
     "summary": [
       "Relationship stress can affect sleep, mood, concentration, and a person’s sense of safety. Couples may seek help for repeated arguments, distance, trust concerns, changes after a life event, or difficulty discussing sensitive topics. A psychiatric consultation can consider how mental health symptoms and relationship stress may be interacting.",
       "The first discussion clarifies what each person hopes to address and what type of support may be suitable. A psychiatrist is not automatically a couples therapist; depending on the concern, a referral to a trained couples counsellor or therapist may be recommended. Each partner should have space to raise concerns respectfully."
@@ -616,9 +616,9 @@ export const services = {
   },
   "adolescent-mental-health": {
     "title": "Teen and Adolescent Mental Health",
-    "heading": "Teen and Adolescent Mental Health in Malad West, Mumbai",
-    "seoTitle": "Teen Psychiatrist in Malad West, Mumbai",
-    "description": "Psychiatric consultation in Malad West, Mumbai for adolescents experiencing changes in mood, anxiety, sleep, behaviour, or school functioning.",
+    "heading": "Teen and Adolescent Mental Health in Malad East, Mumbai",
+    "seoTitle": "Teen Psychiatrist in Malad East, Mumbai",
+    "description": "Psychiatric consultation in Malad East, Mumbai for adolescents experiencing changes in mood, anxiety, sleep, behaviour, or school functioning.",
     "summary": [
       "Teenagers may face pressure from school, friendships, family changes, identity, health, and social media. Persistent anxiety, low mood, withdrawal, irritability, sleep changes, or a drop in functioning can signal that more support is needed. Adolescents may show distress differently from adults, and listening without blame can make it easier to understand what is going on.",
       "An assessment considers the young person's concerns, development, school and home settings, physical health, and safety. The clinician may speak with the adolescent and caregiver together or separately as appropriate. Privacy and caregiver involvement are explained in a way suited to the young person's age and circumstances."
@@ -657,9 +657,9 @@ export const services = {
   },
   "online-psychiatry": {
     "title": "Online Psychiatry Consultation",
-    "heading": "Online Psychiatry Consultation in Malad West, Mumbai",
-    "seoTitle": "Online Psychiatry Consultation in Malad West, Mumbai",
-    "description": "Book an online psychiatry consultation with Dr. Abhijeet Holambe for mental health care and follow-up in Malad West, Mumbai.",
+    "heading": "Online Psychiatry Consultation in Malad East, Mumbai",
+    "seoTitle": "Online Psychiatry Consultation in Malad East, Mumbai",
+    "description": "Book an online psychiatry consultation with Dr. Abhijeet Holambe for mental health care and follow-up in Malad East, Mumbai.",
     "summary": [
       "An online psychiatry consultation can be a convenient way to discuss mental health when travel, work, health, or distance makes an in-person visit difficult. You can talk about symptoms, medicines, sleep, stress, and possible next steps from a private space. Some concerns can be assessed online, while others require examination or tests in person.",
       "Before the appointment, the practice can let you know how the session will take place. Use a reliable connection and a quiet, private room where you can speak freely. If you have previous prescriptions, reports, or a current medicine list, keep them nearby. Online care is not suitable for every emergency or every assessment."
