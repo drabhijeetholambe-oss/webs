@@ -92,7 +92,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </section>}
         <section className="mt-12 rounded-3xl bg-brand p-6 text-white sm:p-8">
           <h2 className="font-serif text-2xl font-medium">Talk to Dr. Holambe</h2>
-          <p className="mt-2 text-sm leading-6 text-white/80">In person at Sun Multispeciality Hospital, Malad West, or online. Hindi, Marathi and English.</p>
+          <p className="mt-2 text-sm leading-6 text-white/80">In person at Madhav Multispeciality Hospital, Malad East, or online. Hindi, Marathi and English.</p>
           <div className="mt-5 flex flex-col gap-3 sm:flex-row"><a href={Info.WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-mint px-6 py-3 text-sm font-semibold text-brand-deep transition hover:bg-white">Book on WhatsApp</a><a href={Info.PHONE_LINK} className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Call now</a></div>
         </section>
         <section className="mt-12">
