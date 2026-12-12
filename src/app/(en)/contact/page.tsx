@@ -5,8 +5,8 @@ import * as Info from "@/app/config/constants/info";
 
 const siteUrl = "https://www.drabhijeetholambe.com";
 export const metadata: Metadata = {
-  title: "Contact and Directions | Malad West, Mumbai",
-  description: "Contact Dr. Abhijeet Holambe in Malad West, Mumbai. Find the clinic address, consultation hours, phone, WhatsApp, email, and Google Maps directions.",
+  title: "Contact and Directions | Malad East, Mumbai",
+  description: "Contact Dr. Abhijeet Holambe in Malad East, Mumbai. Find the clinic address, consultation hours, phone, WhatsApp, email, and Google Maps directions.",
   alternates: { canonical: "/contact" },
 };
 export default function ContactPage() {
@@ -15,7 +15,7 @@ export default function ContactPage() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}} />
     <div className="mx-auto max-w-6xl">
       <nav aria-label="Breadcrumb" className="mb-8 text-sm text-subtle"><Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span>Contact</span></nav>
-      <div className="max-w-2xl"><p className="text-xs font-semibold uppercase tracking-[0.2em] text-ink-soft">Contact and directions</p><h1 className="mt-4 font-serif text-4xl font-medium leading-tight text-ink sm:text-5xl">Plan your consultation.</h1><p className="mt-5 text-base leading-7 text-body">Request an in-person appointment at Sun Multispeciality Hospital or ask about an online consultation.</p></div>
+      <div className="max-w-2xl"><p className="text-xs font-semibold uppercase tracking-[0.2em] text-ink-soft">Contact and directions</p><h1 className="mt-4 font-serif text-4xl font-medium leading-tight text-ink sm:text-5xl">Plan your consultation.</h1><p className="mt-5 text-base leading-7 text-body">Request an in-person appointment at Madhav Multispeciality Hospital or ask about an online consultation.</p></div>
       <div className="mt-10 grid overflow-hidden rounded-3xl border border-line bg-white shadow-sm lg:grid-cols-[0.82fr_1.18fr]">
         <div className="p-6 sm:p-9">
           <h2 className="font-serif text-2xl font-medium text-ink">Dr. Abhijeet Holambe</h2>
@@ -28,7 +28,7 @@ export default function ContactPage() {
           </div>
           <p className="mt-5 text-sm leading-6 text-body"><strong className="text-ink">Consultation fees:</strong> First consultation ₹1,800 · Follow-up ₹1,500</p><p className="mt-2 text-sm leading-6 text-body"><strong className="text-ink">Languages:</strong> Hindi · Marathi · English</p><a className="mt-7 inline-flex min-h-12 items-center justify-center rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-soft" href={Info.GOOGLE_MAPS} target="_blank" rel="noopener noreferrer">Open Google Maps directions ↗</a>
         </div>
-        <div className="min-h-[360px] bg-cloud sm:min-h-[480px]"><iframe title="Sun Multispeciality Hospital location in Malad West, Mumbai" src="https://www.google.com/maps?q=Sun%20Multispeciality%20Hospital%2C%20Malad%20West%2C%20Mumbai&output=embed" width="100%" height="100%" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="min-h-[360px] w-full border-0 sm:min-h-[480px]" /></div>
+        <div className="min-h-[360px] bg-cloud sm:min-h-[480px]"><iframe title="Madhav Multispeciality Hospital in Malad East, Mumbai" src="https://www.google.com/maps?q=Sun%20Multispeciality%20Hospital%2C%20Malad%20West%2C%20Mumbai&output=embed" width="100%" height="100%" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="min-h-[360px] w-full border-0 sm:min-h-[480px]" /></div>
       </div>
       <p className="mt-8 text-sm text-body">For information about what to expect, visit <Link className="font-medium text-ink-soft underline underline-offset-4" href="/faq">frequently asked questions</Link>.</p>
     </div>
