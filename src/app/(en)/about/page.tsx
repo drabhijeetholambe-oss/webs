@@ -6,8 +6,8 @@ import { ABOUT, CONSULTATION_LANGUAGES, FIRST_CONSULTATION_FEE, FOLLOW_UP_CONSUL
 const siteUrl = "https://www.drabhijeetholambe.com";
 
 export const metadata: Metadata = {
-  title: { absolute: "About Dr. Abhijeet Holambe | Psychiatrist in Malad West, Mumbai" },
-  description: "Dr. Abhijeet Holambe, psychiatrist, de-addiction specialist and sexologist in Malad West, Mumbai: KEM and JJ training, 6 years of experience, fees and languages.",
+  title: { absolute: "About Dr. Abhijeet Holambe | Psychiatrist in Malad East, Mumbai" },
+  description: "Dr. Abhijeet Holambe, psychiatrist, de-addiction specialist and sexologist in Malad East, Mumbai: KEM and JJ training, 6 years of experience, fees and languages.",
   alternates: { canonical: "/about", languages: { "en-IN": "/about", "hi-IN": "/hi/about", "mr-IN": "/mr/about" } },
 };
 
@@ -21,7 +21,7 @@ export default function AboutPage() {
     <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16 lg:px-10">
       <nav aria-label="Breadcrumb" className="mb-8 text-sm text-subtle"><Link href="/" className="hover:text-ink">Home</Link><span className="mx-2">/</span><span>About</span></nav>
       <div className="grid items-center gap-12 md:grid-cols-[0.85fr_1.15fr] lg:gap-20">
-        <div className="relative mx-auto w-full max-w-md"><div aria-hidden="true" className="absolute -inset-3 rounded-[2rem] border border-line-strong" /><Image src="/dr-abhijeet-holambe-clinic.jpg" alt="Dr. Abhijeet Holambe at his clinic in Malad West, Mumbai" width={1600} height={2844} priority sizes="(max-width: 768px) 90vw, 420px" className="relative aspect-[4/5] w-full rounded-[1.75rem] object-cover object-[center_30%] shadow-xl" /></div>
+        <div className="relative mx-auto w-full max-w-md"><div aria-hidden="true" className="absolute -inset-3 rounded-[2rem] border border-line-strong" /><Image src="/dr-abhijeet-holambe-clinic.jpg" alt="Dr. Abhijeet Holambe at his clinic in Malad East, Mumbai" width={1600} height={2844} priority sizes="(max-width: 768px) 90vw, 420px" className="relative aspect-[4/5] w-full rounded-[1.75rem] object-cover object-[center_30%] shadow-xl" /></div>
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-ink-soft">About the psychiatrist</p>
           <h1 className="mt-4 font-serif text-4xl font-medium leading-tight tracking-tight text-ink sm:text-5xl">Dr. Abhijeet Holambe</h1>
