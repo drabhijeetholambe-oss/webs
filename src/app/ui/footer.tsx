@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="grid gap-10 border-b border-white/15 pb-10 md:grid-cols-[1.15fr_0.85fr]">
           <div className="max-w-xl">
             <h2 className="flex items-center gap-3 font-serif text-2xl font-medium"><span className="grid h-10 w-10 place-items-center rounded-full border border-white/15 bg-white/[0.06]" aria-hidden="true"><Heart className="h-4 w-4 text-mint" /></span>{Info.NAME}</h2>
-            <p className="mt-5 leading-7 text-white/80">Psychiatrist, de-addiction specialist and sexologist in Malad West, Mumbai. Appointments by prior booking.</p>
+            <p className="mt-5 leading-7 text-white/80">Psychiatrist, de-addiction specialist and sexologist in Malad East, Mumbai. Appointments by prior booking.</p>
             <address className="mt-5 flex gap-3 not-italic text-sm leading-7 text-white/80"><MapPin className="mt-1 h-4 w-4 shrink-0 text-mint" /><span>{Info.ADDRESS}</span></address>
           </div>
           <div className="space-y-4 text-sm text-white/80">
@@ -22,7 +22,7 @@ export default function Footer() {
         </div>
         <div className="border-b border-white/15 py-6"><p className="text-xs font-semibold uppercase tracking-[0.18em] text-mint">Find me on</p><div className="mt-3 flex flex-wrap gap-4 text-sm"><a href={Info.GOOGLE_MAPS} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">Google Maps</a><a href={Info.PRACTO} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">Practo</a><a href={Info.YOUTUBE} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">YouTube</a><a href={Info.LINKEDIN} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">LinkedIn</a></div></div><div className="flex flex-col gap-2 pt-6 text-xs text-white/80 sm:flex-row sm:items-center sm:justify-between">
           <span>© {new Date().getFullYear()} {Info.NAME}</span>
-          <span>Malad West, Mumbai · Maharashtra</span>
+          <span>Malad East, Mumbai · Maharashtra</span>
         </div>
       </div>
     </footer>
