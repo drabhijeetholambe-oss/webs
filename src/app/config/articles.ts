@@ -22,7 +22,7 @@ export const articles: Article[] = [
     title: "How much does a psychiatrist cost in Mumbai?",
     description: "What decides psychiatrist fees in Mumbai, what a first visit and follow ups cost at Dr. Abhijeet Holambe's Malad East practice, and other costs to plan for.",
     published: DATE,
-    updated: DATE,
+    updated: "2026-12-12",
     intro: "Cost is one of the first questions people ask before booking. Fees in Mumbai vary from one psychiatrist to another, so it helps to know what affects the price and what you are paying for.",
     sections: [
       {
