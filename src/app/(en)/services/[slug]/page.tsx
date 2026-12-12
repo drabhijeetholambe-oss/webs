@@ -86,7 +86,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <Link href="/#services" className="hover:text-ink">Services</Link><span className="mx-2" aria-hidden="true">/</span><span>{service.title}</span>
         </nav>
         <header className="border-b border-line pb-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-ink-soft">{slug === "sexual-health" ? "Psychiatrist and sexologist · Malad West, Mumbai" : "Psychiatric consultation · Malad West, Mumbai"}</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-ink-soft">{slug === "sexual-health" ? "Psychiatrist and sexologist · Malad East, Mumbai" : "Psychiatric consultation · Malad East, Mumbai"}</p>
           <h1 className="mt-4 font-serif text-4xl font-medium leading-tight tracking-tight text-ink sm:text-5xl">{service.heading}</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-body">{slug === "sexual-health" ? "As a psychiatrist and sexologist, Dr. Holambe offers a confidential, respectful setting to discuss sexual health concerns and their psychological, relationship, medication, and general health factors." : service.description}</p>
         </header>
@@ -148,7 +148,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <p className="mt-10 border-t border-line pt-6 text-xs leading-5 text-subtle">Last reviewed by Dr. Abhijeet Holambe, MD Psychiatry — October 2026.</p>
         <section className="mt-12 rounded-3xl border border-line bg-mist p-6 sm:p-8">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-            <Image src="/dr-abhijeet-holambe-clinic.jpg" alt="Dr. Abhijeet Holambe, psychiatrist in Malad West" width={1600} height={2844} sizes="96px" className="h-24 w-24 rounded-full object-cover object-[center_25%]" />
+            <Image src="/dr-abhijeet-holambe-clinic.jpg" alt="Dr. Abhijeet Holambe, psychiatrist in Malad East" width={1600} height={2844} sizes="96px" className="h-24 w-24 rounded-full object-cover object-[center_25%]" />
             <div className="flex-1">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-soft">About the psychiatrist</p>
               <h2 className="mt-2 font-serif text-2xl font-medium text-ink">Dr. Abhijeet Holambe</h2>
