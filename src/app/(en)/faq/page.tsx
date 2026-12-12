@@ -14,15 +14,15 @@ const faqs = [
   ["How do I book an appointment?","Call or message the practice on WhatsApp using the contact details on this website to request an appointment."],
   ["What are the consultation fees?","The first consultation is ₹1,800. Follow-up consultations are ₹1,500."],
   ["Which languages can I use?","Consultations are available in Hindi, Marathi, and English."],
-  ["Where is the clinic?","Dr. Holambe consults at Sun Multispeciality Hospital, Excel House, No. 6, B. J. Patel Road, opposite SNDT College, near Liberty Garden, Kanchpada, Malad West, Mumbai 400064."],
+  ["Where is the clinic?","Dr. Holambe consults at Madhav Multispeciality Hospital, Om Heights, Haji Bapu Road, Govindnagar, Malad East, Mumbai 400097."],
   ["What are the clinic hours?","The listed consultation hours are 11:00 am to 4:00 pm, Monday to Sunday. Appointments are by prior booking."],
   ["Can I bring a family member?","Yes, if you would find it helpful. You may also ask for time to speak with the doctor privately."],
   ["Can I stop my medication if I feel better?","Do not stop or change prescribed medication without discussing it with the prescriber. They can help you review benefits, risks, and a suitable plan."],
   ["What if I am in an emergency?","This website is not an emergency service. If you or someone else is at immediate risk, contact local emergency services or go to the nearest hospital."],
 ];
 export const metadata: Metadata = {
-  title: { absolute: "Psychiatrist FAQs, Malad West | Dr. Abhijeet Holambe" },
-  description: "Answers about booking, privacy, medicines, fees, online consultations, hours and first visits with psychiatrist Dr. Abhijeet Holambe in Malad West, Mumbai.",
+  title: { absolute: "Psychiatrist FAQs, Malad East | Dr. Abhijeet Holambe" },
+  description: "Answers about booking, privacy, medicines, fees, online consultations, hours and first visits with psychiatrist Dr. Abhijeet Holambe in Malad East, Mumbai.",
   alternates: { canonical: "/faq" },
 };
 export default function FAQPage() {
