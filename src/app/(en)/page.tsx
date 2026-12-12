@@ -10,22 +10,22 @@ import * as Info from "@/app/config/constants/info";
 const siteUrl = "https://www.drabhijeetholambe.com";
 
 export const metadata: Metadata = {
-  title: { absolute: "Psychiatrist in Malad West, Mumbai | Dr. Abhijeet Holambe" },
-  description: "Psychiatrist in Malad West, Mumbai and KEM and JJ Hospital alumnus. Dr. Abhijeet Holambe offers mental health, sexual health and de-addiction care, online too.",
+  title: { absolute: "Psychiatrist in Malad East, Mumbai | Dr. Abhijeet Holambe" },
+  description: "Psychiatrist in Malad East, Mumbai and KEM and JJ Hospital alumnus. Dr. Abhijeet Holambe offers mental health, sexual health and de-addiction care, online too.",
   alternates: { canonical: "/", languages: { "en-IN": "/", "hi-IN": "/hi", "mr-IN": "/mr" } },
   openGraph: {
     type: "website",
     url: siteUrl,
     siteName: "Dr. Abhijeet Holambe",
-    title: "Psychiatrist in Malad West, Mumbai | Dr. Abhijeet Holambe",
-    description: "Psychiatric consultations for mental health, sexual health and de-addiction in Malad West, Mumbai. Online appointments are available by arrangement.",
+    title: "Psychiatrist in Malad East, Mumbai | Dr. Abhijeet Holambe",
+    description: "Psychiatric consultations for mental health, sexual health and de-addiction in Malad East, Mumbai. Online appointments are available by arrangement.",
     locale: "en_IN",
     images: [Info.OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Psychiatrist in Malad West, Mumbai | Dr. Abhijeet Holambe",
-    description: "Psychiatric consultations for mental health, sexual health and de-addiction in Malad West, Mumbai.",
+    title: "Psychiatrist in Malad East, Mumbai | Dr. Abhijeet Holambe",
+    description: "Psychiatric consultations for mental health, sexual health and de-addiction in Malad East, Mumbai.",
     images: [Info.OG_IMAGE.url],
   },
 };
@@ -36,8 +36,8 @@ export default function Home() {
     "@type": "MedicalWebPage",
     "@id": siteUrl + "/#webpage",
     url: siteUrl + "/",
-    name: "Psychiatrist in Malad West, Mumbai | Dr. Abhijeet Holambe",
-    description: "Psychiatric consultations for mental health, sexual health and de-addiction in Malad West, Mumbai.",
+    name: "Psychiatrist in Malad East, Mumbai | Dr. Abhijeet Holambe",
+    description: "Psychiatric consultations for mental health, sexual health and de-addiction in Malad East, Mumbai.",
     isPartOf: { "@id": siteUrl + "/#website" },
     about: { "@id": siteUrl + "/#person" },
     mainEntity: { "@id": siteUrl + "/#person" },
