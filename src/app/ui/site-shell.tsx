@@ -24,13 +24,13 @@ const openingHours = weekdays.map((day) => ({
   opens: "11:00",
   closes: "16:00",
 }));
-const serviceAreas = ["Malad West, Mumbai", "Kandivali, Mumbai", "Goregaon, Mumbai", "Borivali, Mumbai", "Mumbai, Maharashtra, India"].map((name) => ({ "@type": "Place", name }));
+const serviceAreas = ["Malad East, Mumbai", "Kandivali, Mumbai", "Goregaon, Mumbai", "Borivali, Mumbai", "Mumbai, Maharashtra, India"].map((name) => ({ "@type": "Place", name }));
 const clinicAddress = {
   "@type": "PostalAddress",
-  streetAddress: "Excel House, No. 6, B. J. Patel Road, opposite SNDT College, near Liberty Garden, Kanchpada",
-  addressLocality: "Malad West, Mumbai",
+  streetAddress: "Om Heights, Haji Bapu Road, Govindnagar",
+  addressLocality: "Malad East, Mumbai",
   addressRegion: "Maharashtra",
-  postalCode: "400064",
+  postalCode: "400097",
   addressCountry: "IN",
 };
 const siteStructuredData = {
@@ -65,13 +65,12 @@ const siteStructuredData = {
     {
       "@type": "MedicalClinic",
       "@id": siteUrl + "/#clinic",
-      name: "Sun Multispeciality Hospital — Dr. Abhijeet Holambe",
+      name: "Madhav Multispeciality Hospital — Dr. Abhijeet Holambe",
       url: siteUrl + "/",
       image: siteUrl + "/dr-abhijeet-holambe-clinic.jpg",
       telephone: Info.PHONE,
       email: Info.EMAIL,
       address: clinicAddress,
-      geo: { "@type": "GeoCoordinates", latitude: 19.1902295, longitude: 72.8418623 },
       openingHoursSpecification: openingHours,
       medicalSpecialty: "https://schema.org/Psychiatric",
       areaServed: serviceAreas,
@@ -89,7 +88,6 @@ const siteStructuredData = {
       telephone: Info.PHONE,
       email: Info.EMAIL,
       address: clinicAddress,
-      geo: { "@type": "GeoCoordinates", latitude: 19.1902295, longitude: 72.8418623 },
       openingHoursSpecification: openingHours,
       medicalSpecialty: "https://schema.org/Psychiatric",
       areaServed: serviceAreas,
@@ -103,19 +101,19 @@ const siteStructuredData = {
 
 export const siteMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Dr. Abhijeet Holambe | Psychiatrist, De-addiction Specialist and Sexologist in Malad West, Mumbai", template: "%s | Dr. Abhijeet Holambe" },
-  description: "Dr. Abhijeet Holambe is a psychiatrist, de-addiction specialist and sexologist in Malad West, Mumbai, with 6 years of clinical experience. Consultations cover mental health, sexual health and de-addiction.",
+  title: { default: "Dr. Abhijeet Holambe | Psychiatrist, De-addiction Specialist and Sexologist in Malad East, Mumbai", template: "%s | Dr. Abhijeet Holambe" },
+  description: "Dr. Abhijeet Holambe is a psychiatrist, de-addiction specialist and sexologist in Malad East, Mumbai, with 6 years of clinical experience. Consultations cover mental health, sexual health and de-addiction.",
   alternates: { canonical: "/", languages: { "en-IN": "/", "hi-IN": "/hi", "mr-IN": "/mr" } },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
     siteName: "Dr. Abhijeet Holambe",
-    title: "Dr. Abhijeet Holambe | Psychiatrist, De-addiction Specialist and Sexologist in Malad West, Mumbai",
-    description: "Psychiatrist, de-addiction specialist and sexologist in Malad West, Mumbai, with 6 years of clinical experience. Consultations in Hindi, Marathi and English.",
+    title: "Dr. Abhijeet Holambe | Psychiatrist, De-addiction Specialist and Sexologist in Malad East, Mumbai",
+    description: "Psychiatrist, de-addiction specialist and sexologist in Malad East, Mumbai, with 6 years of clinical experience. Consultations in Hindi, Marathi and English.",
     images: [Info.OG_IMAGE],
   },
-  twitter: { card: "summary_large_image", title: "Dr. Abhijeet Holambe | Psychiatrist, De-addiction Specialist and Sexologist in Malad West, Mumbai", description: "Psychiatrist, de-addiction specialist and sexologist in Malad West, Mumbai, with 6 years of clinical experience.", images: [Info.OG_IMAGE.url] },
+  twitter: { card: "summary_large_image", title: "Dr. Abhijeet Holambe | Psychiatrist, De-addiction Specialist and Sexologist in Malad East, Mumbai", description: "Psychiatrist, de-addiction specialist and sexologist in Malad East, Mumbai, with 6 years of clinical experience.", images: [Info.OG_IMAGE.url] },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
 };
 
