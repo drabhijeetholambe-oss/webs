@@ -55,7 +55,7 @@ const siteStructuredData = {
       email: Info.EMAIL,
       knowsLanguage: ["Hindi", "Marathi", "English"],
       sameAs: socialProfiles,
-      worksFor: { "@id": siteUrl + "/#physician" },
+      worksFor: { "@id": siteUrl + "/#clinic" },
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "Seth GS Medical College and KEM Hospital" },
         { "@type": "CollegeOrUniversity", name: "Grant Medical College and JJ Hospital, Mumbai" },
@@ -65,7 +65,7 @@ const siteStructuredData = {
     {
       "@type": "MedicalClinic",
       "@id": siteUrl + "/#clinic",
-      name: "Madhav Multispeciality Hospital — Dr. Abhijeet Holambe",
+      name: "Dr. Abhijeet Holambe",
       url: siteUrl + "/",
       image: siteUrl + "/dr-abhijeet-holambe-clinic.jpg",
       telephone: Info.PHONE,
