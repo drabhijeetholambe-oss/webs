@@ -2,6 +2,8 @@ import { MapPin, Clock3, Phone } from "lucide-react";
 import Link from "next/link";
 import * as Info from "@/app/config/constants/info";
 
+const mapQuery = encodeURIComponent("Madhav Multispeciality Hospital, Om Heights, Haji Bapu Road, Govindnagar, Malad East, Mumbai 400097");
+
 export default function Locations() {
   return (
     <section id="locations" className="scroll-reveal bg-cloud py-20 text-ink sm:py-24">
@@ -16,7 +18,7 @@ export default function Locations() {
             <Link href="/contact" className="mt-5 inline-flex text-sm font-semibold text-ink-soft underline decoration-line-strong underline-offset-4 hover:text-ink">Full address, hours and contact details</Link>
             <a className="mt-7 inline-flex items-center justify-center rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-soft" href={Info.GOOGLE_MAPS} target="_blank" rel="noopener noreferrer">Open directions <span aria-hidden="true" className="ml-2">↗</span></a>
           </div>
-          <div className="min-h-[340px] bg-cloud sm:min-h-[420px]"><iframe title="Map to Madhav Multispeciality Hospital in Malad East, Mumbai" src="https://www.google.com/maps?q=Sun%20Multispeciality%20Hospital%2C%20Malad%20West%2C%20Mumbai&output=embed" width="100%" height="100%" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="min-h-[340px] w-full border-0 sm:min-h-[420px]" /></div>
+          <div className="min-h-[340px] bg-cloud sm:min-h-[420px]"><iframe title="Map to Madhav Multispeciality Hospital in Malad East, Mumbai" src={"https://www.google.com/maps?q=" + mapQuery + "&output=embed"} width="100%" height="100%" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="min-h-[340px] w-full border-0 sm:min-h-[420px]" /></div>
         </div>
       </div>
     </section>
