@@ -4,7 +4,6 @@ import About from "@/app/ui/about";
 import Services from "@/app/ui/services";
 import Locations from "@/app/ui/locations";
 import VisitSteps from "@/app/ui/visit-steps";
-import Reviews from "@/app/ui/reviews";
 import * as Info from "@/app/config/constants/info";
 
 const siteUrl = "https://www.drabhijeetholambe.com";
@@ -49,7 +48,6 @@ export default function Home() {
     <VisitSteps />
     <About />
     <Services />
-    <Reviews />
     <Locations />
     <section className="bg-accent-deep py-14 text-white sm:py-16">
       <div className="mx-auto flex max-w-6xl flex-col gap-5 px-5 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
