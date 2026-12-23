@@ -19,11 +19,11 @@ const DATE = "2026-10-05";
 export const articles: Article[] = [
   {
     slug: "psychiatrist-fees-in-mumbai",
-    title: "How much does a psychiatrist cost in Mumbai?",
-    description: "What decides psychiatrist fees in Mumbai, what a first visit and follow ups cost at Dr. Abhijeet Holambe's Malad East practice, and other costs to plan for.",
+    title: "Psychiatrist Fees in Mumbai: ₹1,800 First Visit | Dr. Abhijeet Holambe",
+    description: "Psychiatrist consultation fees in Mumbai: ₹1,800 for the first visit and ₹1,500 for follow-ups at Dr. Abhijeet Holambe’s Malad East practice. Online appointments by arrangement.",
     published: DATE,
-    updated: "2026-12-12",
-    intro: "Cost is one of the first questions people ask before booking. Fees in Mumbai vary from one psychiatrist to another, so it helps to know what affects the price and what you are paying for.",
+    updated: "2026-12-23",
+    intro: "At Dr. Abhijeet Holambe’s Malad East practice, the first consultation is ₹1,800 and follow-up visits are ₹1,500. Psychiatrist fees in Mumbai vary by clinic, experience and visit type; this guide explains what to expect before booking.",
     sections: [
       {
         heading: "What affects the fee",
